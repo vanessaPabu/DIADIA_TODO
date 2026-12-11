@@ -1,0 +1,9 @@
+{
+  "name": "Panel Comercial",
+  "short_name": "Comercial",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fdf8f1",
+  "theme_color": "#f3c9a8",
+  "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
