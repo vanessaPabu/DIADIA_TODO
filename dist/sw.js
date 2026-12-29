@@ -5,7 +5,7 @@
 //   con internet se trae lo nuevo; sin internet se muestra lo último que se vio.
 // Cambia VERSION cuando quieras forzar que todos bajen la app nueva.
 // =====================================================
-const VERSION = 'v10'
+const VERSION = 'v11'
 const APP = 'dia-app-' + VERSION
 const DATOS = 'dia-datos'
 const INICIO = new URL('./', self.registration.scope).href
